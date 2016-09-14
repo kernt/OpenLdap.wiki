@@ -33,4 +33,5 @@
 * https://github.com/feg-giessen/ldap
 * https://github.com/carloniere/ldap # docker files 
 * https://github.com/tscherf/ldap # ldap scripts
-* 
+* https://github.com/martymac/ldapscripts
+* https://github.com/brentley/ldapProfile  # ldap aci example
